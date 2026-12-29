@@ -1,0 +1,10 @@
+{
+  "name": "王者荣耀世界配装助手",
+  "short_name": "配装助手",
+  "description": "五部位配装、特性统计与凑装计算",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0f18",
+  "theme_color": "#0a0f18",
+  "icons": [{"src":"favicon.svg","sizes":"any","type":"image/svg+xml"}]
+}
